@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Xerox — Phase 1
 
 Customer-facing upload and print-configuration starter for a single Xerox shop.
@@ -56,3 +57,7 @@ Some mobile browser features and camera/QR scanning require HTTPS outside localh
 2. Build Electron owner dashboard and Windows printer discovery.
 3. Add server-verified UPI payment, webhook reconciliation and refunds.
 4. Add a local print agent with a paid-job-only queue and printer status checks.
+=======
+# smart-xerox
+QR-Based Smart Xerox Self-Service Printing System
+>>>>>>> 783acbc7114a09b317ea242363366a8ccc770ae9
