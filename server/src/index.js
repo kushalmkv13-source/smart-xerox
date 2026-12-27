@@ -50,12 +50,15 @@ const app = express();
 app.use(helmet({
   crossOriginResourcePolicy: { policy: "cross-origin" }
 }));
-
+console.log("CORS CLIENT_ORIGIN:", CLIENT_ORIGIN);
 app.use(cors({
   origin: CLIENT_ORIGIN.split(",").map(s => s.trim()),
   credentials: true
 }));
-
+app.use((req, res, next) => {
+  console.log("Request Origin:", req.headers.origin);
+  next();
+});
 app.use(express.json({ limit: "1mb" }));
 
 app.use(sessionMiddleware);
